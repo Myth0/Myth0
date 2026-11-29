@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- HERO BANNER — Cyberpunk city, full width -->
+  
   <img src="https://media.tenor.com/kB8Iwu2ZbnQAAAAC/cyberpunk-2077.gif" width="100%" alt="Cyberpunk city at night" />
 
   # Hi, I'm Ghulam Ahmad 👋
@@ -59,7 +59,7 @@ On the security side, I learn networking, system security, and ethical hacking b
 
 ### 🎨 Creator
 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExejBxc3NvNTd2MDZscXdydjcwMXI5OHo1anVydWdqcnQza2wxemV4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NmCkdiL0nUxBm/giphy.gif" width="320" alt="Anime drawing and design" />
+<img src="https://media.tenor.com/oFT_AckAEwoAAAAC/anime-typing.gif" width="320" alt="Anime girl typing on a laptop" />
 
 **Video Editing · Graphic Design · Automation**
 
@@ -78,10 +78,10 @@ On the security side, I learn networking, system security, and ethical hacking b
 ## Coding & AI in Action
 
 <div align="center">
-  <img src="https://media.tenor.com/LkQzw7k5DV4AAAAC/anime-hacking.gif" width="400" alt="Anime fast typing / coding" />
-  <img src="https://storage0.gifvibe.com/BqYF568SqM091pBGRU.gif" width="400" alt="Anime character working with code on screens" />
+  <img src="https://media.tenor.com/LkQzw7k5DV4AAAAC/anime-hacking.gif" width="400" alt="Anime fast typing and coding" />
+  <img src="https://media.tenor.com/Bgi_54meeiMAAAAC/anime-typing.gif" width="400" alt="Anime girl with headphones typing on a laptop" />
   <br/>
-  <sub>Left: fast coding & hacking practice &nbsp;·&nbsp; Right: working with code, screens & AI workflows</sub>
+  <sub>Left: fast coding & hacking practice &nbsp;·&nbsp; Right: late-night work — editing, coding & AI workflows</sub>
 </div>
 
 ---
@@ -102,9 +102,7 @@ On the security side, I learn networking, system security, and ethical hacking b
 
 I'm building practical projects in security and content automation. I'll add them here as they're ready.
 
-<!-- Add your projects like this:
-- [Project name](https://github.com/Myth0/project-name) — one line on what it does
--->
+
 
 ---
 
@@ -116,6 +114,18 @@ I'm building practical projects in security and content automation. I'll add the
   <br/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myth0&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
+
+---
+
+## My 3D Contribution Graph
+
+
+<div align="center">
+  <img src="https://media.tenor.com/bhbciND-xRAAAAAC/matrix-matrix-code.gif" width="100%" alt="Matrix digital rain — animated cyber hacking background, green code falling on black" />
+  <img src="https://raw.githubusercontent.com/Myth0/Myth0/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Myth0's dark animated rainbow 3D GitHub contribution graph — cyber, hacking and creator mix" />
+</div>
+
+
 
 ---
 
