@@ -1,73 +1,130 @@
 <div align="center">
-  
 
-  <h1>Hi, I'm Maaz Waheed </h1>
-  <p>Student developer focused on AI, LLMs, and Machine Learning — building useful things.</p>
+  <!-- HERO BANNER — Cyberpunk city, full width -->
+  <img src="https://media.tenor.com/kB8Iwu2ZbnQAAAAC/cyberpunk-2077.gif" width="100%" alt="Cyberpunk city at night" />
 
-  <a href="https://maaz-dev.vercel.app/">
-    <img src="https://img.shields.io/badge/Website-maaz--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  # Hi, I'm Ghulam Ahmad 👋
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=BS+Cybersecurity+Student;Ethical+Hacker+%7C+Bug+Bounty+%7C+Recon;Video+Editor+%7C+Graphic+Designer;YouTube+Automation+%7C+AI+Prompt+Engineer" alt="Typing animation" />
+
+  **BS Cybersecurity · Ethical Hacking · Video Editing · Graphic Design · YouTube Automation · AI**
+
+  <a href="https://github.com/Myth0">
+    <img src="https://img.shields.io/badge/GitHub-Myth0-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Myth0" />
   </a>
-  <a href="https://maaz-dev.vercel.app/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Projects-0ea5e9?style=for-the-badge" alt="Portfolio" />
-  </a>
+
 </div>
 
 ---
 
-### 🛠 Tech I use
+## About Me
+
+<img align="right" src="https://media.tenor.com/zzntm2_9B3gAAAAC/hacker.gif" width="380" alt="Anime hacker at multiple monitors" />
+
+I'm **Ghulam Ahmad** — a BS Cybersecurity student who works on both sides of the screen: **security and creation**.
+
+On the security side, I learn networking, system security, and ethical hacking by actually doing it — labs, recon, and testing systems. On the creative side, I edit videos, design graphics, and build YouTube automation and AI workflows.
+
+- 🎓 **BS Cybersecurity** — networking, Linux, system security
+- 🛡️ Ethical hacking, recon, and bug bounty in practice
+- 🎬 Video editing and graphic design for content and brands
+- 📺 YouTube automation — scripting, editing, growth
+- 🤖 AI prompt engineering for content and workflows
+
+<br clear="right"/>
+
+---
+
+## What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🛡️ Security
+
+<img src="https://media.tenor.com/fmNdyGN4z5kAAAAC/hacking-lucy.gif" width="320" alt="Lucy from Cyberpunk: Edgerunners hacking" />
+
+**Ethical Hacking · Recon · Bug Bounty**
+
+- Networking — TCP/IP, ports, protocols
+- Linux and system-level understanding
+- Ethical hacking fundamentals
+- Recon and OSINT
+- Bug bounty and vulnerability hunting
+- Databases — SQL / SQLite
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🎨 Creator
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExejBxc3NvNTd2MDZscXdydjcwMXI5OHo1anVydWdqcnQza2wxemV4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/NmCkdiL0nUxBm/giphy.gif" width="320" alt="Anime drawing and design" />
+
+**Video Editing · Graphic Design · Automation**
+
+- Video editing — reels and long-form
+- Graphic design — thumbnails, posters, branding
+- YouTube automation — scripting and growth
+- AI prompt engineering — content workflows
+- Social media creatives
+
+</td>
+</tr>
+</table>
+
+---
+
+## Coding & AI in Action
+
+<div align="center">
+  <img src="https://media.tenor.com/LkQzw7k5DV4AAAAC/anime-hacking.gif" width="400" alt="Anime fast typing / coding" />
+  <img src="https://storage0.gifvibe.com/BqYF568SqM091pBGRU.gif" width="400" alt="Anime character working with code on screens" />
+  <br/>
+  <sub>Left: fast coding & hacking practice &nbsp;·&nbsp; Right: working with code, screens & AI workflows</sub>
+</div>
+
+---
+
+## Skills & Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,numpy,pandas,opencv,python,c,js,html,css,flask,nodejs,jupyter,androidstudio,git,github,linux,ubuntu,arch,kali,windows,rust&perline=11" />
+  <img src="https://skillicons.dev/icons?i=python,c,js,linux,ubuntu,kali,windows,git,github,html,css&perline=8" alt="Languages and systems" />
 </p>
 
----
-
-### 🚀 Featured — AI, LLM & ML
-- [OmniRegress](https://github.com/42Wor/OmniRegress) — The fast, modern Python & Rust library for all your regression adventures. A comprehensive toolkit for regression analysis.
-- [ChatAPI — AI Chat Assistant](https://github.com/MIbnEKhalid/ChatAPI) — Modern AI chat app powered by Google Gemini API with user management, conversation history, and admin dashboard. Team project.
-- [Gas Plant Predictive Maintenance Model](https://github.com/42Wor/Gas-plant-failure-predictor) — LSTM-based RUL prediction for proactive maintenance and failure prevention.
-- [Regression](https://github.com/42Wor/Regression) — Clear, from-scratch linear regression implementation to illustrate fundamentals.
-
-### 🧰 Dev Tools & Web
-- [MBKAUTHEPY](https://github.com/42Wor/mbkauthepy) — Secure, extensible authentication system for Flask. Ported from Node.js for multi-language full‑stack support.
-
-- [WebPortal](https://github.com/MIbnEKhalid/WebPortal) Portal MBK Tech Studio is a comprehensive web application built with Node.js, Express, and Handlebars. It provides a modern dashboard interface with robust user management, security features, markdown editing capabilities, AI integration, and comprehensive analytics. The application uses PostgreSQL databases with Redis for session management and includes advanced security monitoring.
-
-
-
-<details>
-  <summary>More projects</summary>
-  
-- [M-DEV Portfolio](https://github.com/42Wor/M-DEV) — Responsive personal site.
-- [M-DEV Chat](https://github.com/42Wor/M-DEV-Chat) — Real‑time chat with Socket.IO.
-- [maazDB (Python)](https://github.com/42Wor/maazDB_python) — Tiny NoSQL library for Python.
-- [maazDB (JavaScript)](https://github.com/42Wor/maazDB_js) — Lightweight NoSQL for JS/Node.
-- [Rust Learning Journey](https://github.com/42Wor/Rust-I-learn) — Notes and mini‑projects in Rust.
-- [NotifyMe](https://github.com/42Wor/NotifyMe) — android application and Notification
- 
-</details>
+**Security:** Burp Suite · Wireshark · Nmap · Metasploit  
+**Editing & Design:** Premiere Pro · Photoshop · CapCut  
+**AI & Automation:** ChatGPT · AI content workflows
 
 ---
-![alt text](profile-3d-contrib/profile-night-view.svg)
 
-### 📊 GitHub Stats
+## Projects
+
+I'm building practical projects in security and content automation. I'll add them here as they're ready.
+
+<!-- Add your projects like this:
+- [Project name](https://github.com/Myth0/project-name) — one line on what it does
+-->
+
+---
+
+## GitHub Stats
+
 <div align="center">
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=42Wor&theme=transparent&hide_border=true" alt="GitHub Streak" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=42Wor&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Myth0&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Myth0&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <br/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Myth0&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
 ---
+
+## Connect
+
 <div align="center">
 
-  ![alt text](Assets/gif2.gif)
-  ![alt text](Assets/gif3.gif)
+**GitHub:** https://github.com/Myth0
 
+Open to learning, collaborating, and working on security or content projects.
 
 </div>
----
-
-### ✉️ Connect
-- Website: https://maaz-dev.vercel.app/
-- Email: [maazwaheed@gmail.com](mailto:maazwaheed@gmail.com)
-- GitHub: https://github.com/42Wor
-
-<sub>Open to collaborations and learning together. Feel free to reach out!</sub>
