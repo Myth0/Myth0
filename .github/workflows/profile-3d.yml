@@ -1,5 +1,11 @@
 name: GitHub-Profile-3D-Contrib
 
+# FIX: GitHub's default GITHUB_TOKEN is read-only since 2023.
+# Without this, the "Commit & Push" step fails with:
+# remote: Permission to Myth0/Myth0.git denied to github-actions[bot] (403)
+permissions:
+  contents: write
+
 on:
   schedule: # 03:00 JST == 18:00 UTC
     - cron: "9 18 * * *"
@@ -10,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     name: generate-github-profile-3d-contrib
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -19,7 +25,10 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions[bot]@users.noreply.github.com
-          git add -A .
-          if git commit -m "generated"; then
+          git add profile-3d-contrib
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "generated"
             git push
           fi
