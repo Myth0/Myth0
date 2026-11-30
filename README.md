@@ -1,7 +1,7 @@
 <div align="center">
 
-  
-  <img src="https://media.tenor.com/kB8Iwu2ZbnQAAAAC/cyberpunk-2077.gif" width="100%" alt="Cyberpunk city at night" />
+ 
+  <img src="https://media.tenor.com/kB8Iwu2ZbnQAAAAC/cyberpunk-2077.gif" width="100%" height="260" alt="Cyberpunk city at night" />
 
   # Hi, I'm Ghulam Ahmad 👋
 
@@ -17,7 +17,7 @@
 
 ---
 
-## About Me!
+## About Me
 
 <img align="right" src="https://media.tenor.com/zzntm2_9B3gAAAAC/hacker.gif" width="380" alt="Anime hacker at multiple monitors" />
 
@@ -122,9 +122,9 @@ I'm building practical projects in security and content automation. I'll add the
 
 <div align="center">
   <img src="https://media.tenor.com/bhbciND-xRAAAAAC/matrix-matrix-code.gif" width="100%" alt="Matrix digital rain — animated cyber hacking background, green code falling on black" />
-  <img src="https://raw.githubusercontent.com/Myth0/Myth0/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Myth0's dark animated rainbow 3D GitHub contribution graph — cyber, hacking and creator mix" />
+ 
+  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Myth0&theme=neon&width=1400&height=700&stats=true" width="100%" alt="High resolution 3D isometric contribution graph — neon cyber theme" />
 </div>
-
 
 
 ---
