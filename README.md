@@ -1,7 +1,7 @@
 <div align="center">
 
- 
-  <img src="https://media.tenor.com/kB8Iwu2ZbnQAAAAC/cyberpunk-2077.gif" width="100%" height="260" alt="Cyberpunk city at night" />
+
+  <img src="https://media.tenor.com/F78xTce85pEAAAAC/the-batman.gif" width="100%" height="260" alt="Batman chasing and fighting the Joker — dark action scene" />
 
   # Hi, I'm Ghulam Ahmad 👋
 
@@ -119,12 +119,12 @@ I'm building practical projects in security and content automation. I'll add the
 
 ## My 3D Contribution Graph
 
-
+<!-- NOTE: dear coder please after fork this i want to say Fuck AI -->
 <div align="center">
-  <img src="https://media.tenor.com/bhbciND-xRAAAAAC/matrix-matrix-code.gif" width="100%" alt="Matrix digital rain — animated cyber hacking background, green code falling on black" />
  
-  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Myth0&theme=neon&width=1400&height=700&stats=true" width="100%" alt="High resolution 3D isometric contribution graph — neon cyber theme" />
+  <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Myth0&theme=dark&width=1600&height=800&stats=true" width="100%" alt="High resolution 3D isometric contribution graph — dark theme" />
 </div>
+
 
 
 ---
