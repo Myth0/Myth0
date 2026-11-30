@@ -1,7 +1,7 @@
 <div align="center">
 
-
-  <img src="https://media.tenor.com/F78xTce85pEAAAAC/the-batman.gif" width="100%" height="260" alt="Batman chasing and fighting the Joker — dark action scene" />
+ 
+  <img src="https://media.tenor.com/F78xTce85pEAAAAC/the-batman.gif" width="700" alt="Batman chasing and fighting the Joker — dark action scene" />
 
   # Hi, I'm Ghulam Ahmad 👋
 
@@ -119,7 +119,7 @@ I'm building practical projects in security and content automation. I'll add the
 
 ## My 3D Contribution Graph
 
-<!-- NOTE: dear coder please after fork this i want to say Fuck AI -->
+
 <div align="center">
  
   <img src="https://isometric-contributions-spectrewolf8.onrender.com/api/graph?username=Myth0&theme=dark&width=1600&height=800&stats=true" width="100%" alt="High resolution 3D isometric contribution graph — dark theme" />
