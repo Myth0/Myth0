@@ -1,7 +1,7 @@
 <div align="center">
 
  
-  <img src="https://media.tenor.com/F78xTce85pEAAAAC/the-batman.gif" width="700" alt="Batman chasing and fighting the Joker — dark action scene" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExendseDN1ZDFwaGYyMXM3emswYnhxOTRpMzhkMWJmNjlpNDQxMnV4OSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5gXYzsVBmjIsw/200.webp" />
 
   # Hi, I'm Ghulam Ahmad 👋
 
