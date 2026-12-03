@@ -1,7 +1,7 @@
 <div align="center">
 
  
-  <img src="https://cdn.pixabay.com/animation/2022/09/07/08/55/08-55-43-_512.gif" />
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2p5cHU1djJ3YWpmdWM4ZnhxbDVzbDNsZ240amt3c3o1MGN6djRkZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Hn9UFbbZokeH40KVAk/giphy.webp" />
 
   # Hi, I'm Ghulam Ahmad 👋
 
