@@ -1,7 +1,7 @@
 <div align="center">
 
  
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTdvNm1xNTg1Z2NuZGdra2J6c3kwNGg5M2xlaW1vYzdpN2k4cXF5aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/q8oNoIjm3JCBDijYJS/200.webp" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3J2eGVzaTdhZTR5cDlmMXowcTdsbnVmODlsb21iM21nMjdzeDRhMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qwr614iHK9bqdXfeF8/200.webp" />
 
   # Hi, I'm Ghulam Ahmad 👋
 
