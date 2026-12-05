@@ -1,9 +1,8 @@
 <div align="center">
 
  
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3J2eGVzaTdhZTR5cDlmMXowcTdsbnVmODlsb21iM21nMjdzeDRhMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qwr614iHK9bqdXfeF8/200.webp" />
-
-  # Hi, I'm Ghulam Ahmad 👋
+  
+  ![Ghulam Ahmad](https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,100:000000&height=300&section=header&text=Ghulam%20Ahmad&fontSize=70&fontColor=ffffff&animation=fadeIn&desc=BS%20Cybersecurity%20Student%20-%20Ethical%20Hacker%20-%20Creator&descSize=20&descAlignY=75)
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=BS+Cybersecurity+Student;Ethical+Hacker+%7C+Bug+Bounty+%7C+Recon;Video+Editor+%7C+Graphic+Designer;YouTube+Automation+%7C+AI+Prompt+Engineer" alt="Typing animation" />
 
