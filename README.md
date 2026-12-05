@@ -8,6 +8,8 @@
 
   **BS Cybersecurity · Ethical Hacking · Video Editing · Graphic Design · YouTube Automation · AI**
 
+<a>  <img align="center" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExengxdG54YmM5MnhlaHMwem8zdW13YTF1MTZvNXlvbGc1bDBkc3ptZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xtDNNzKJoOGEHWhjSQ/200.webp"/> </a>
+
   <a href="https://github.com/Myth0">
     <img src="https://img.shields.io/badge/GitHub-Myth0-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Myth0" />
   </a>
