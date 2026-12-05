@@ -98,18 +98,6 @@ On the security side, I learn networking, system security, and ethical hacking b
 
 ---
 
-## Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| [OSC LMS](https://github.com/Myth0/osc-lms) | Full Learning Management System — courses, batches, enrollments, payments, attendance, quizzes, certificates | Next.js · Supabase · TypeScript |
-| [IAM Attack Graph](https://github.com/Myth0/iam-attack-graph) | AWS IAM attack-path analysis & visualization | Python · FastAPI · React |
-| [PhishGuard](https://github.com/Myth0/url_detector) | Phishing URL detector | Python · Flask · SQLite |
-| [Personal Security Audit & Password Tool](https://github.com/Myth0/tsg-cybersec-p01-ghulamahmad) | Password strength & breach check (Have I Been Pwned) | Python |
-| [1st Login System](https://github.com/Myth0/1st-login-system) | Secure login system | — |
-
----
-
 ## Certifications
 
 - **OPSWAT** — Cybersecurity Fundamentals Associate (OCFA) · ID JWujWiJ7A · 2026
@@ -150,12 +138,12 @@ On the security side, I learn networking, system security, and ethical hacking b
 
 ## Connect
 
-<div align="center">
+<p align="center">
+<a href="https://www.tiktok.com/@typo_grey"><img src="https://img.shields.io/badge/TikTok-%40typo__grey-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok — @typo_grey"></a>
+<a href="https://myth0.github.io/ghulam-ahmad-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Ghulam_Ahmad-00FF41?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio — Ghulam Ahmad"></a>
+<a href="https://github.com/Myth0"><img src="https://img.shields.io/badge/GitHub-Myth0-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Myth0"></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ghulam_Ahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghulam-ahmad-cyber/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Ghulam_Ahmad-00FF41?style=for-the-badge&logo=google-chrome&logoColor=black)](https://myth0.github.io/ghulam-ahmad-portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Myth0-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Myth0)
+🎵 TikTok — daily grind, hacking & comedy
 
 Open to internships, learning, collaborating, and working on security or content projects.
-
-</div>
