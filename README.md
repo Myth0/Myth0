@@ -145,6 +145,7 @@ On the security side, I learn networking, system security, and ethical hacking b
 <a href="https://github.com/Myth0"><img src="https://img.shields.io/badge/GitHub-Myth0-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Myth0"></a>
 </p>
 
-🎵 TikTok — daily grind, hacking & comedy
+More Knowledge You have Less You Feel
+                        (G.Ahmad)
 
 Open to internships, learning, collaborating, and working on security or content projects.
