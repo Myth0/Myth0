@@ -100,7 +100,26 @@ On the security side, I learn networking, system security, and ethical hacking b
 
 ## Projects
 
-I'm building practical projects in security and content automation. I'll add them here as they're ready.
+| Project | What it does | Tech |
+|---|---|---|
+| [OSC LMS](https://github.com/Myth0/osc-lms) | Full Learning Management System — courses, batches, enrollments, payments, attendance, quizzes, certificates | Next.js · Supabase · TypeScript |
+| [IAM Attack Graph](https://github.com/Myth0/iam-attack-graph) | AWS IAM attack-path analysis & visualization | Python · FastAPI · React |
+| [PhishGuard](https://github.com/Myth0/url_detector) | Phishing URL detector | Python · Flask · SQLite |
+| [Personal Security Audit & Password Tool](https://github.com/Myth0/tsg-cybersec-p01-ghulamahmad) | Password strength & breach check (Have I Been Pwned) | Python |
+| [1st Login System](https://github.com/Myth0/1st-login-system) | Secure login system | — |
+
+---
+
+## Certifications
+
+- **OPSWAT** — Cybersecurity Fundamentals Associate (OCFA) · ID JWujWiJ7A · 2026
+- **OPSWAT** — Introduction to Critical Infrastructure Protection (ICIP) · ID 8h9i9RQi0g · 2026
+- **Hackviser** — Certified Cybersecurity Foundations (CORE) · ID HV-CORE-7QM40GRM · 2026
+- **Cisco** — Introduction to Cybersecurity · 2026
+- **Cisco** — Getting Started with Cisco Packet Tracer · 2026
+- **TechBiz Security Academy** — Certified Ethical Hacking (CEH) Penetration Testing Internship · with distinction
+- **Zynex Solutions** — Cyber Security Course · 2026
+- **TryHackMe** — Byte Lotus · 2026
 
 
 
@@ -133,8 +152,10 @@ I'm building practical projects in security and content automation. I'll add the
 
 <div align="center">
 
-**GitHub:** https://github.com/Myth0
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ghulam_Ahmad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghulam-ahmad-cyber/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Ghulam_Ahmad-00FF41?style=for-the-badge&logo=google-chrome&logoColor=black)](https://myth0.github.io/ghulam-ahmad-portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Myth0-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Myth0)
 
-Open to learning, collaborating, and working on security or content projects.
+Open to internships, learning, collaborating, and working on security or content projects.
 
 </div>
